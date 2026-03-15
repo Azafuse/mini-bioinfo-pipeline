@@ -1,0 +1,3 @@
+# Pipeline Configuration
+input_fastq: "data/barcode77.fastq"
+output_dir: "results"
